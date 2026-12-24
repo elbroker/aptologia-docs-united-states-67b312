@@ -1,0 +1,13 @@
+# Whitewater Park Apartments, Boise, ID: Rent & Availability
+
+> Whitewater Park is at 365 N Whitewater Park Blvd, Boise, ID 83702. Rent runs from $1,694 to $2,095 a month across 7 listed units.
+
+## Key findings
+
+1. Whitewater Park is at 365 N Whitewater Park Blvd, Boise, ID 83702. Rent runs from $1,694 to $2,095 a month across 7 listed units.
+2. Where is Whitewater Park? 365 N Whitewater Park Blvd, Boise, ID 83702.
+3. How much is rent at Whitewater Park? 1 bed: from $1,893; 2 beds: from $1,694; 3 beds: from $2,086.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/building/whitewater-park-boise-id](https://www.aptologia.com/us/building/whitewater-park-boise-id)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
