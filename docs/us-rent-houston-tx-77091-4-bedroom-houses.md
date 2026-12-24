@@ -1,0 +1,12 @@
+# 15 4+-Bedroom Houses for Rent in ZIP 77091 (Houston area)
+
+> 4+-Bedroom Houses for Rent in ZIP 77091 (Houston area): 15 listings, from $1,739. Median $2,480/mo. Prices in USD per month. Figures from active listings,…
+
+## Data summary
+
+1. How many 4+-bedroom houses for rent in ZIP 77091 (Houston area) are there? 15 active listings as of December 18, 2026, without duplicates.
+2. What is the median rent of 4+-bedroom houses for rent in ZIP 77091 (Houston area)? There are 15 4+-bedroom houses for rent in ZIP 77091 (Houston area) today. The median rent is $2,480 per month; 8 in 10 are between $1,739 and $3,590. Per sq ft: $1.31.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/houston-tx/77091/4-bedroom-houses](https://www.aptologia.com/us/rent/houston-tx/77091/4-bedroom-houses)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
